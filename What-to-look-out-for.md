@@ -3,6 +3,7 @@
 ## List:
 
 *  Accelerometer {{Analyze in progress}}
+[Goto analysis page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Accelerometer-Data-Maven-Rover)
 *  Electra ultra high-frequency terminal
 *  extreme ultraviolet monitor
 *  high gain antenna
