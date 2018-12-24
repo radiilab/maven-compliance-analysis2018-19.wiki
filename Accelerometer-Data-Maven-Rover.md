@@ -7,6 +7,7 @@ Documentation of the instrument
 Accelerometer home
 
 [Instrument home ](https://pds-atmospheres.nmsu.edu/data_and_services/atmospheres_data/MAVEN/maven_acc.html)
+![Oddessey saw large amplitude waves during early morning  in N. Hemisphere](https://pds-atmospheres.nmsu.edu/data_and_services/atmospheres_data/MAVEN/images/acc_graph.png)
 
 Annual compliance dataset (Updated wef. 10/12/2018)
 
