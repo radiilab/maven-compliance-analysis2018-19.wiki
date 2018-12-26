@@ -4,10 +4,10 @@
 
 *  Accelerometer {{Analyze in progress}}
 [Goto analysis page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Accelerometer-Data-Maven-Rover)
-*  Electra ultra high-frequency terminal
-*  extreme ultraviolet monitor
-*  high gain antenna
-*  imaging ultraviolet spectrograph
+*  Electra ultra high-frequency terminal [Go to page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Electra-High-Frequency-terminal-(-EUT-))
+*  extreme ultraviolet monitor[Goto page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Extreme-Ultraviolet-monitor-(-EUV-))
+*  high gain antenna[Goto Page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/High-Gain-Antenna-(-HGA-))
+*  imaging ultraviolet spectrograph[Goto page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Imaging-Ultraviolet-Spectrograph-(IUVS))
 *  lang Muir probe and waves
 *  magnetometer 
 *  neutral gas and ion mass spectrometer 
