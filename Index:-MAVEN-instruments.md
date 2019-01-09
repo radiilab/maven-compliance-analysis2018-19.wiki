@@ -8,15 +8,15 @@
 *  extreme ultraviolet monitor[Goto page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Extreme-Ultraviolet-monitor-(-EUV-))
 *  high gain antenna[Goto Page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/High-Gain-Antenna-(-HGA-))
 *  imaging ultraviolet spectrograph[Goto page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Imaging-Ultraviolet-Spectrograph-(IUVS))
-*  lang Muir probe and waves
-*  magnetometer 
-*  neutral gas and ion mass spectrometer 
-*  radio occultation science experiment
-*  remote sensing data processing unit
-*  solar energetic particle
-*  supra thermal and thermal ion composition
-*  solar wind electron analyzer 
-*  solar wind ion analyzer
+*  lang Muir probe and waves[Go to page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Langmuir-Probe-and-Waves-Instrument-(-LPW-))
+*  magnetometer [Go to page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Magnetometer-(-MAG-))
+*  neutral gas and ion mass spectrometer [Go to page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Neutral-Gas-and-Ion-Mass-Spectrometer-(-NGIMS-))
+*  radio occultation science experiment[Go to page ](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Radio-Ocultation-Science-Experiment-(-ROSE-))
+*  remote sensing data processing unit[Go to page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Remote-Sensing-Data-Processing-Unit-(-RSDPU-))
+*  solar energetic particle [Go to page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Solar-Energetic-Particle-Instrument-(-SEP-))
+*  supra thermal and thermal ion composition [Go to page ](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Supra-Thermal-and-Thermal-Ion-Composition-(-STATIC-))
+*  solar wind electron analyzer [Go to page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Solar-Wind-Electron-Analyzer-(-SWEA-))
+*  solar wind ion analyzer [Go to page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Solar-Wind-Ion-Analyser-(-SWIA-))
 
 # NASA Jet Propulsion Laboratory NAIF is the computation zone 
 [Mars Maven Naif support](https://pds-atmospheres.nmsu.edu/data_and_services/atmospheres_data/MAVEN/naif.html)
