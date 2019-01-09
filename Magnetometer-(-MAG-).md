@@ -7,3 +7,4 @@ The magnetometer sensors are located at the very end of the solar array panels o
 ## 3 datasets available
 `Only a few datasets are available and others are listed on the instrument home at PDS NASA`
 
+[Get the data here](https://pds-ppi.igpp.ucla.edu/ditdos/download?id=pds://PPI/maven.anc)
