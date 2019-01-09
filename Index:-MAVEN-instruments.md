@@ -3,7 +3,7 @@
 ## List:
 
 *  Accelerometer {{Analyze in progress}}
-[Goto analysis page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Accelerometer-Data-Maven-Rover)
+[Goto analysis page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Accelerometer-(-ACC-))
 *  Electra ultra high-frequency terminal [Go to page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Electra-High-Frequency-terminal-(-EUT-))
 *  extreme ultraviolet monitor[Goto page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/Extreme-Ultraviolet-monitor-(-EUV-))
 *  high gain antenna[Goto Page](https://github.com/radiilab/maven-compliance-analysis2018-19/wiki/High-Gain-Antenna-(-HGA-))
