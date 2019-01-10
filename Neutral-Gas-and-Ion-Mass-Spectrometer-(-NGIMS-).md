@@ -4,3 +4,6 @@ The MAVEN Neutral Gas and Ion Mass Spectrometer (NGIMS) is a high sensitivity qu
 ## Maven ancilliary bundle 
 
 [Get the data](https://pds-ppi.igpp.ucla.edu/ditdos/download?id=pds://PPI/maven.anc)
+
+## USAGE
+[Read a report](https://spaceflight101.com/maven/instrument-overview/)
